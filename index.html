@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Fit Finance | Painel financeiro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen">
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">SF</div>
+        <div><strong>Studio Fit</strong><span>Finance</span></div>
+      </div>
+      <nav aria-label="Menu principal">
+        <a class="nav-link active" href="#painel"><span>▦</span> Dashboard</a>
+        <a class="nav-link" href="#alunos"><span>♙</span> Alunos</a>
+        <a class="nav-link" href="#pagamentos"><span>▣</span> Pagamentos</a>
+        <a class="nav-link" href="#extrato"><span>▤</span> Extrato</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="online-dot"></span> Sistema financeiro</div>
+    </aside>
+
+    <main class="main-content" id="painel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">VISÃO GERAL</p>
+          <h1>Painel financeiro</h1>
+          <p class="subtitle">Acompanhe os resultados do seu estúdio em um só lugar.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">SF</div>
+          <div><strong>Studio Fit</strong><span>Administrador</span></div>
+        </div>
+      </header>
+
+      <section class="summary-grid" aria-label="Resumo financeiro">
+        <article class="summary-card revenue">
+          <div class="card-top"><span>Receitas do mês</span><span class="metric-icon">↗</span></div>
+          <strong class="metric">R$ 7.200,00</strong>
+          <p><span class="positive">+ 12%</span> em relação ao mês passado</p>
+        </article>
+        <article class="summary-card expenses">
+          <div class="card-top"><span>Despesas do mês</span><span class="metric-icon">↘</span></div>
+          <strong class="metric">R$ 2.350,00</strong>
+          <p>Contas e equipamentos</p>
+        </article>
+        <article class="summary-card pending">
+          <div class="card-top"><span>Pagamentos pendentes</span><span class="metric-icon">◷</span></div>
+          <strong class="metric">R$ 950,00</strong>
+          <p>3 mensalidades em aberto</p>
+        </article>
+        <article class="summary-card balance">
+          <div class="card-top"><span>Saldo do mês</span><span class="metric-icon">＝</span></div>
+          <strong class="metric">R$ 4.850,00</strong>
+          <p>Receitas menos despesas</p>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel chart-panel">
+          <div class="panel-heading">
+            <div><h2>Receitas e despesas</h2><p>Movimentação dos últimos 6 meses</p></div>
+            <span class="period">Mai – Out 2026⌄</span>
+          </div>
+          <div class="legend"><span><i class="legend-revenue"></i> Receitas</span><span><i class="legend-expense"></i> Despesas</span></div>
+          <div class="chart" role="img" aria-label="Gráfico ilustrativo de receitas e despesas de maio a outubro">
+            <div class="y-labels"><span>8 mil</span><span>6 mil</span><span>4 mil</span><span>2 mil</span><span>0</span></div>
+            <div class="plot">
+              <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:54%"></b><b class="expense-bar" style="height:28%"></b></div><small>Mai</small></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:68%"></b><b class="expense-bar" style="height:34%"></b></div><small>Jun</small></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:60%"></b><b class="expense-bar" style="height:26%"></b></div><small>Jul</small></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:80%"></b><b class="expense-bar" style="height:42%"></b></div><small>Ago</small></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:72%"></b><b class="expense-bar" style="height:32%"></b></div><small>Set</small></div>
+              <div class="bar-group"><div class="bar-pair"><b style="height:92%"></b><b class="expense-bar" style="height:38%"></b></div><small>Out</small></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="panel activity-panel">
+          <div class="panel-heading"><div><h2>Movimentações recentes</h2><p>Últimos lançamentos registrados</p></div><a href="#extrato" class="see-all">Ver extrato →</a></div>
+          <div class="activity-list">
+            <div class="activity-row"><div class="activity-symbol income-symbol">↗</div><div class="activity-info"><strong>Mensalidade – Ana Silva</strong><span>Hoje, 10:30 · Receita</span></div><b class="amount-in">+ R$ 350,00</b></div>
+            <div class="activity-row"><div class="activity-symbol income-symbol">↗</div><div class="activity-info"><strong>Mensalidade – Pedro Santos</strong><span>Ontem, 15:10 · Receita</span></div><b class="amount-in">+ R$ 250,00</b></div>
+            <div class="activity-row"><div class="activity-symbol expense-symbol">↘</div><div class="activity-info"><strong>Compra de equipamentos</strong><span>08/10/2026 · Despesa</span></div><b class="amount-out">− R$ 450,00</b></div>
+            <div class="activity-row"><div class="activity-symbol expense-symbol">↘</div><div class="activity-info"><strong>Aluguel do estúdio</strong><span>01/10/2026 · Despesa</span></div><b class="amount-out">− R$ 1.200,00</b></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel students-panel" id="alunos">
+          <div class="panel-heading"><div><h2>Alunos em destaque</h2><p>Resumo das mensalidades</p></div><a href="#alunos" class="see-all">Ver alunos →</a></div>
+          <div class="student-table-wrap">
+            <table>
+              <thead><tr><th>Aluno</th><th>Plano</th><th>Mensalidade</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td><span class="student-avatar">AS</span>Ana Silva</td><td>Premium</td><td>R$ 350,00</td><td><span class="status paid">Pago</span></td></tr>
+                <tr><td><span class="student-avatar">PS</span>Pedro Santos</td><td>Básico</td><td>R$ 250,00</td><td><span class="status waiting">Pendente</span></td></tr>
+                <tr><td><span class="student-avatar">JC</span>Julia Costa</td><td>Premium</td><td>R$ 350,00</td><td><span class="status paid">Pago</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="panel quick-panel" id="pagamentos">
+          <div class="panel-heading"><div><h2>Atenção aos pagamentos</h2><p>O que precisa ser acompanhado</p></div></div>
+          <div class="payment-alert"><div><strong>3 mensalidades</strong><span>aguardando pagamento</span></div><span class="alert-number">03</span></div>
+          <div class="payment-alert overdue"><div><strong>1 mensalidade</strong><span>com vencimento atrasado</span></div><span class="alert-number">01</span></div>
+          <a class="primary-link" href="#extrato">Consultar movimentações <span>→</span></a>
+        </article>
+      </section>
+      <footer id="extrato">Studio Fit Finance · Projeto acadêmico FIAP · Dados fictícios para fins de prototipagem.</footer>
+    </main>
+  </div>
+</body>
+</html>
